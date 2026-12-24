@@ -1,0 +1,12 @@
+/Users/isaacadrian/Desktop/ChessEngine/ChessEngine.Core/bin/Debug/net11.0/ChessEngine.Core.deps.json
+/Users/isaacadrian/Desktop/ChessEngine/ChessEngine.Core/bin/Debug/net11.0/ChessEngine.Core.dll
+/Users/isaacadrian/Desktop/ChessEngine/ChessEngine.Core/bin/Debug/net11.0/ChessEngine.Core.pdb
+/Users/isaacadrian/Desktop/ChessEngine/ChessEngine.Core/obj/Debug/net11.0/ChessEngine.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/isaacadrian/Desktop/ChessEngine/ChessEngine.Core/obj/Debug/net11.0/ChessEngine.Core.AssemblyInfoInputs.cache
+/Users/isaacadrian/Desktop/ChessEngine/ChessEngine.Core/obj/Debug/net11.0/ChessEngine.Core.AssemblyInfo.cs
+/Users/isaacadrian/Desktop/ChessEngine/ChessEngine.Core/obj/Debug/net11.0/ChessEngine.Core.csproj.CoreCompileInputs.cache
+/Users/isaacadrian/Desktop/ChessEngine/ChessEngine.Core/obj/Debug/net11.0/ChessEngine.Core.dll
+/Users/isaacadrian/Desktop/ChessEngine/ChessEngine.Core/obj/Debug/net11.0/refint/ChessEngine.Core.dll
+/Users/isaacadrian/Desktop/ChessEngine/ChessEngine.Core/obj/Debug/net11.0/ChessEngine.Core.pdb
+/Users/isaacadrian/Desktop/ChessEngine/ChessEngine.Core/obj/Debug/net11.0/ref/ChessEngine.Core.dll
+/Users/isaacadrian/Desktop/ChessEngine/ChessEngine.Core/obj/Debug/net11.0/ChessEng.D1650DF6.Up2Date

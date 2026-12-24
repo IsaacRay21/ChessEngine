@@ -1,0 +1,11 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "C#: ChessEngine.Cli",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/ChessEngine.Cli/ChessEngine.Cli.csproj",
+        }
+    ]
+}

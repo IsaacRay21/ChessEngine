@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ChessEngine.Cli/ChessEngine.Cli.csproj" />
+  <Project Path="ChessEngine.Core/ChessEngine.Core.csproj" />
+  <Project Path="ChessEngine.UI/ChessEngine.UI.csproj" />
+</Solution>

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "+UU6aFtAWrs=",
+  "success": true,
+  "projectFilePath": "/Users/isaacadrian/Desktop/ChessEngine/ChessEngine.Cli/ChessEngine.Cli.csproj",
+  "expectedPackageFiles": [
+    "/Users/isaacadrian/.nuget/packages/system.commandline/3.0.1/system.commandline.3.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
